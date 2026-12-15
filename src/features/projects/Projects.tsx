@@ -26,6 +26,18 @@ function ProjectCta({ cta }: { cta: NonNullable<Project['cta']> }) {
   )
 }
 
+function ProjectImage({ image }: { image: NonNullable<Project['image']> }) {
+  // BASE_URL respeta el subpath de GitHub Pages (/personal-portfolio/).
+  return (
+    <img
+      src={`${import.meta.env.BASE_URL}${image.src}`}
+      alt={image.alt}
+      loading="lazy"
+      className="aspect-video w-full rounded-xl object-cover ring-1 ring-border"
+    />
+  )
+}
+
 export function Projects() {
   const [featured, ...secondary] = projects
 
@@ -45,6 +57,11 @@ export function Projects() {
 
       <div className="flex flex-col gap-6">
         <article className="rounded-2xl bg-surface p-8 ring-1 ring-border sm:p-10">
+          {featured.image && (
+            <div className="mb-8">
+              <ProjectImage image={featured.image} />
+            </div>
+          )}
           <p className="text-sm font-medium uppercase tracking-widest text-accent">
             {featured.category}
           </p>
@@ -84,6 +101,11 @@ export function Projects() {
               key={project.name}
               className="flex flex-col rounded-2xl bg-surface p-6 ring-1 ring-border"
             >
+              {project.image && (
+                <div className="mb-5">
+                  <ProjectImage image={project.image} />
+                </div>
+              )}
               <p className="text-sm font-medium uppercase tracking-widest text-accent">
                 {project.category}
               </p>

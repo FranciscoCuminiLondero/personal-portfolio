@@ -10,6 +10,8 @@ const skillCategories: SkillCategory[] = [
       'React',
       'TypeScript',
       'JavaScript',
+      'Next.js',
+      'Astro',
       'HTML',
       'CSS',
       'Tailwind CSS',
@@ -17,21 +19,16 @@ const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    title: 'Backend',
-    skills: ['Node.js', 'Express', 'Python', 'REST APIs'],
+    title: 'Datos y servicios',
+    skills: ['Supabase', 'PostgreSQL', 'REST APIs', 'Mercado Pago'],
   },
   {
     title: 'Tools',
-    skills: ['Git', 'GitHub', 'Linux'],
+    skills: ['Git', 'GitHub', 'Vercel', 'Linux', 'AI-assisted Development'],
   },
   {
     title: 'Currently Learning',
-    skills: [
-      'Backend Development',
-      'Software Architecture',
-      'Full Stack Development',
-      'AI-assisted Development',
-    ],
+    skills: ['Node.js', 'Express', 'Backend Development', 'Software Architecture'],
   },
 ]
 

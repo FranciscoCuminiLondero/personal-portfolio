@@ -11,7 +11,8 @@ type ExperienceItem = {
 const experience: ExperienceItem[] = [
   {
     role: 'Frontend Developer',
-    company: 'Gen-AI Microsystems — MIKA',
+    company: 'XGen-AI (ex Gen-AI Microsystems) — MIKA',
+    date: 'Oct 2024 – Jul 2026 · Remoto (Madrid, España)',
     description:
       'Frontend Developer en MIKA, plataforma de IA generativa orientada a industrias reguladas. Desarrollo enfocado exclusivamente en el frontend y su integración con los servicios del producto.',
     technologies: [

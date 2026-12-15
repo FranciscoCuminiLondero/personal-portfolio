@@ -10,7 +10,7 @@ const facts: AboutFact[] = [
   { label: 'Rol', value: siteConfig.role },
   {
     label: 'Formación',
-    value: 'Técnico Universitario en Programación en formación',
+    value: 'Tecnicatura Universitaria en Programación, UTN (en curso)',
   },
 ]
 
@@ -32,15 +32,16 @@ export function About() {
       <div className="grid gap-10 md:grid-cols-[2fr_1fr] md:gap-16">
         <div className="flex flex-col gap-4 text-lg text-muted">
           <p>
-            Soy Francisco Cumini Londero, Frontend Developer y Técnico
-            Universitario en Programación en formación. Me especializo en
-            construir interfaces web modernas, funcionales y mantenibles
-            utilizando tecnologías como React, TypeScript y Tailwind CSS.
+            Soy Francisco Cumini Londero, Frontend Developer de Rosario,
+            Argentina. Construyo sitios y aplicaciones web modernos,
+            funcionales y mantenibles con React, TypeScript, Next.js y
+            Tailwind CSS.
           </p>
           <p>
-            Actualmente estoy ampliando mi perfil hacia el desarrollo Full
-            Stack, profundizando en backend, arquitectura de software y
-            desarrollo de productos.
+            Trabajé casi dos años en remoto para XGen-AI, una empresa de IA de
+            Madrid, desarrollando el frontend de su plataforma MIKA. Hoy hago
+            proyectos freelance y estoy ampliando mi perfil hacia el backend
+            con Node.js.
           </p>
         </div>
 
