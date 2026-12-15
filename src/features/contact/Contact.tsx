@@ -1,3 +1,4 @@
+import { Download } from 'lucide-react'
 import { GithubIcon, LinkedinIcon } from '../../components/icons'
 import { CtaButton } from '../../components/CtaButton'
 import { siteConfig } from '../../lib/site'
@@ -25,6 +26,15 @@ export function Contact() {
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
           <CtaButton href={`mailto:${siteConfig.email}`}>
             Enviar email
+          </CtaButton>
+
+          <CtaButton
+            href={`${import.meta.env.BASE_URL}${siteConfig.cv}`}
+            download
+            variant="secondary"
+          >
+            <Download className="h-4 w-4" />
+            Descargar CV
           </CtaButton>
 
           {linkedin && (

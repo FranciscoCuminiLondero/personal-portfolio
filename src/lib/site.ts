@@ -6,6 +6,7 @@ export const siteConfig: SiteConfig = {
   description:
     'Desarrollo sitios y aplicaciones web con React y TypeScript.',
   email: 'cuminifrancisco@gmail.com',
+  cv: 'CV-Francisco-Cumini-Londero.pdf',
   social: {
     github: 'https://github.com/FranciscoCuminiLondero',
     linkedin: 'https://www.linkedin.com/in/francisco-cumini',

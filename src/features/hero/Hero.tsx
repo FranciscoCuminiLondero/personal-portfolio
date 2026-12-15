@@ -1,3 +1,4 @@
+import { Download } from 'lucide-react'
 import { GithubIcon, LinkedinIcon } from '../../components/icons'
 import { CtaButton } from '../../components/CtaButton'
 import { siteConfig } from '../../lib/site'
@@ -21,8 +22,13 @@ export function Hero() {
 
         <div className="mt-2 flex flex-wrap items-center justify-center gap-4 md:justify-start">
           <CtaButton href="#proyectos">Ver proyectos</CtaButton>
-          <CtaButton href="#contacto" variant="secondary">
-            Contacto
+          <CtaButton
+            href={`${import.meta.env.BASE_URL}${siteConfig.cv}`}
+            download
+            variant="secondary"
+          >
+            <Download size={16} />
+            Descargar CV
           </CtaButton>
         </div>
 
@@ -55,19 +61,16 @@ export function Hero() {
       </div>
 
       <div className="animate-fade-in-up relative shrink-0">
-        <div className="absolute inset-0 -z-10 rounded-2xl bg-accent/20 blur-3xl" />
-        {/* public/me.png ya viene recortada en círculo con transparencia en
-            las esquinas; el fondo bg-surface + padding arma el marco cuadrado
-            sin que se note el halo translúcido de esas esquinas. */}
-        <div className="rounded-2xl bg-surface p-4 ring-1 ring-border">
-          <img
-            src={`${import.meta.env.BASE_URL}me.png`}
-            alt={siteConfig.name}
-            width={256}
-            height={256}
-            className="h-40 w-40 sm:h-48 sm:w-48 md:h-56 md:w-56"
-          />
-        </div>
+        <div className="absolute inset-6 -z-10 rounded-full bg-accent/20 blur-3xl" />
+        {/* public/me.png es un círculo con la cabeza que sobresale arriba y
+            esquinas 100% transparentes: se muestra sin marco. */}
+        <img
+          src={`${import.meta.env.BASE_URL}me.png`}
+          alt={siteConfig.name}
+          width={256}
+          height={256}
+          className="h-48 w-48 sm:h-56 sm:w-56 md:h-64 md:w-64"
+        />
       </div>
     </section>
   )

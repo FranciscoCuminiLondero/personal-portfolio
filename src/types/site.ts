@@ -7,6 +7,8 @@ export type SiteConfig = {
   role: string
   description: string
   email: string
+  /** CV en PDF servido desde public/ (ruta relativa a BASE_URL). */
+  cv: string
   social: {
     github?: string
     linkedin?: string
